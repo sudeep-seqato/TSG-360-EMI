@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \":*)",
+      "Bash(python -c \"import sys; sys.stdout.buffer.write\\(sys.stdin.buffer.read\\(\\)\\)\" 2)",
+      "Bash(1 python -c \":*)",
+      "Bash(\"C:\\\\Sudeep\\\\SEQATO Projects\\\\TSG 360 EMI\\\\task_list_out.txt\")"
+    ]
+  }
+}
